@@ -1,0 +1,273 @@
+*{
+    margin: 0;
+    padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+body {  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: white;
+}
+.container {
+  width: 100%;
+  overflow-x: hidden;
+  
+}
+
+
+.navbar{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    grid-template-rows: 50px;
+    background-color: rgb(90, 75, 75);
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+}
+.logo{
+    font-size: 1.5rem;
+    color: whitesmoke;
+
+}
+.nav-links{
+    display: grid;
+    grid-auto-flow: column;
+    gap: 30px;
+    align-items: center;
+    justify-content: end;
+    list-style-type: none;
+}
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.nav-links a:hover {
+  color: #00f0ff;
+}
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+  .nav-links {
+        display: none;
+        position: absolute;
+        top: 50px; 
+        left: 0;
+        width: 100%;
+        background: rgb(90, 75, 75);
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+}
+
+.section1 {
+    background-color: rgb(61, 213, 192);
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    min-height: 70vh;
+    padding-top: 50px; 
+}
+.section1 h1{
+    font-size: 2rem;
+}
+
+.section1 img{
+  margin-top: 20px;
+  width: 20vh;
+  height: 20vh;
+}
+.line-with-star {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.line {
+  width: 100px; 
+  height: 1px;
+  background: black; 
+}
+
+.star {
+  font-size: 40px; 
+}
+.section2{
+    display: grid;
+    align-items: center;
+    justify-items: center;
+}
+.section2 h1{
+  font-size: 2.5rem;
+}
+
+.images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+
+.images .image {
+    height: 200px;
+    width: 100%;  
+    object-fit: cover; 
+    border: 5px solid red;
+}
+
+@media screen and (max-width: 500px) {
+    .images {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media screen and (max-width: 399px) {
+  .section1 h3{
+    font-size: 0.8rem;
+}
+    .images {
+        grid-template-columns: repeat(1, 1fr);
+    }
+} 
+
+.section3{
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background-color: rgb(61, 213, 192);
+  grid-template-columns: 1fr;
+  padding-top: 80px; 
+}
+
+.paragraph {
+  text-align: center; }
+
+.section3 h1{
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.paragraph{
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+  gap: 1rem;
+  max-width: 700px;
+  text-align: center;
+
+}
+.section3 button{
+  align-items: center;
+  justify-self: center;
+  padding: 10px;
+  cursor: pointer;
+  background-color: rgb(61, 213, 192);
+  color: white;
+  border: 2px solid white;
+
+}
+.section3 button:hover{
+  cursor: pointer;
+  background-color: white;
+  color: black;
+  border: 2px solid white;
+  transition: color 2s ease;
+}
+.section4 {
+  display: grid;
+  place-items: center;
+  padding: 60px 20px;
+  background-color: #f4f4f4;
+}
+
+.section4 h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.line-with-star {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.line {
+  width: 80px;
+  height: 2px;
+  background: #333;
+}
+
+.star {
+  font-size: 24px;
+  color: #333;
+}
+
+.section4 form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+  max-width: 700px;
+}
+
+.section4 input,
+.section4 textarea {
+   grid-column: 1 / -1; 
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.section4 textarea {
+  grid-column: 1 / -1; 
+  resize: vertical;
+  min-height: 100px;
+}
+
+.section4 button {
+  grid-column: 1 / -1;
+  padding: 12px;
+  font-size: 1rem;
+  background-color: #00f0ff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.section4 button:hover {
+  background-color: #00c4d4;
+}
+
+@media screen and (max-width: 600px) {
+  .section4 form {
+    grid-template-columns: 1fr;
+  }
+}
